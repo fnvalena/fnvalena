@@ -6,7 +6,7 @@
 
 Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo real.
 
-📍 La Serena, Chile · 🎓 INACAP La Serena
+📍 Coquimbo, Chile · 🎓 INACAP La Serena
 
 [![GitHub](https://img.shields.io/badge/GitHub-fnvalena-181717?style=flat-square&logo=github)](https://github.com/fnvalena)
 [![Vercel](https://img.shields.io/badge/Vercel-valcode-000000?style=flat-square&logo=vercel)](https://vercel.com/valcode)
