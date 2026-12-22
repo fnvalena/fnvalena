@@ -17,13 +17,13 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ---
 
-## 👩🏽‍💻 Sobre mí
+## Sobre mí
 
-- 🏥 **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Creo herramientas internas para mi equipo: orden automático de marcajes de unos 5.000 funcionarios, conversión de los archivos de los relojes biométricos para su carga oficial y limpieza de usuarios inactivos en los relojes.
-- 🔐 Diseño sistemas internos con acceso controlado, basados en **CIS Controls** y la normativa chilena de protección de datos.
-- 🤖 Explorando **sistemas multiagente de IA** aplicados a la música electrónica.
-- 🌱 Me interesan el **backend**, la **seguridad**, el **análisis de datos** y el **IoT**.
-- 🤝 Abierta a colaborar en proyectos **Spring Boot**, **Node.js**, **Django** o **FastAPI**.
+- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Creo herramientas internas para mi equipo: orden automático de marcajes de unos 5.000 funcionarios, conversión de los archivos de los relojes biométricos para su carga oficial y limpieza de usuarios inactivos en los relojes.
+- Diseño sistemas internos con acceso controlado, basados en **CIS Controls** y la normativa chilena de protección de datos.
+- Actualmente exploro **sistemas multiagente de IA** aplicados a la música electrónica.
+- Me interesan el **backend**, la **seguridad**, el **análisis de datos** y el **IoT**.
+- Abierta a colaborar en proyectos **Spring Boot**, **Node.js**, **Django** o **FastAPI**.
 
 ---
 
