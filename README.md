@@ -228,14 +228,6 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 </div>
 
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fnvalena/fnvalena/output/github-snake-dark.svg"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fnvalena/fnvalena/output/github-snake.svg"/>
-    <img src="https://raw.githubusercontent.com/fnvalena/fnvalena/output/github-snake-dark.svg" alt="Serpiente de contribuciones"/>
-  </picture>
-</div>
-
 ---
 
 <div align="center">
