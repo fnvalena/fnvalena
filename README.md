@@ -4,6 +4,10 @@
 
 **Estudiante de informática y todo lo que viene con ella 💻✨**
 
+<a href="https://github.com/fnvalena">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=Backend+y+APIs+REST;Apps+m%C3%B3viles+e+IoT;An%C3%A1lisis+de+datos;Automatizaci%C3%B3n+de+procesos;Sistemas+multiagente+de+IA" alt="Texto animado"/>
+</a>
+
 Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo real.
 
 📍 Coquimbo, Chile · 🎓 INACAP La Serena
@@ -28,6 +32,13 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 ---
 
 ## 🚀 Proyectos destacados
+
+### 🆕 Últimos repositorios
+
+<sub>Esta tabla se actualiza automáticamente todos los días.</sub>
+
+<!--LATEST_REPOS:START-->
+<!--LATEST_REPOS:END-->
 
 ### 🌐 Full stack y web
 
@@ -64,7 +75,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 
 ## 🧰 Stack tecnológico
 
-### 💻 Lenguajes
+<sub>Haz clic en cada categoría para ver las tecnologías.</sub>
+
+<details open>
+<summary><b>💻 Lenguajes</b></summary>
+<br>
+
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
@@ -72,7 +88,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-### 🎨 Frontend
+</details>
+
+<details open>
+<summary><b>🎨 Frontend</b></summary>
+<br>
+
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
@@ -81,7 +102,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-### ⚙️ Backend y APIs
+</details>
+
+<details>
+<summary><b>⚙️ Backend y APIs</b></summary>
+<br>
+
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -91,7 +117,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
 
-### 🗄️ Bases de datos
+</details>
+
+<details>
+<summary><b>🗄️ Bases de datos</b></summary>
+<br>
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
@@ -101,7 +132,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=black)
 ![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
-### ☁️ Cloud, DevOps e Infraestructura
+</details>
+
+<details>
+<summary><b>☁️ Cloud, DevOps e Infraestructura</b></summary>
+<br>
+
 ![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Nginx](https://img.shields.io/badge/Nginx-009639?style=for-the-badge&logo=nginx&logoColor=white)
@@ -110,7 +146,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![Windows Server](https://img.shields.io/badge/Windows_Server-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white)
 
-### 📱 Móvil e IoT
+</details>
+
+<details>
+<summary><b>📱 Móvil e IoT</b></summary>
+<br>
+
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
@@ -119,21 +160,41 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![LoRa](https://img.shields.io/badge/LoRa-1E88E5?style=for-the-badge&logo=lora&logoColor=white)
 ![TinyML](https://img.shields.io/badge/TinyML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
 
-### 🛡️ Ciberseguridad y Redes
+</details>
+
+<details>
+<summary><b>🛡️ Ciberseguridad y Redes</b></summary>
+<br>
+
 ![Kali Linux](https://img.shields.io/badge/Kali_Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![CIS Controls](https://img.shields.io/badge/CIS_Controls-1F3A5F?style=for-the-badge&logo=letsencrypt&logoColor=white)
 
-### 📊 Análisis de datos y BI
+</details>
+
+<details>
+<summary><b>📊 Análisis de datos y BI</b></summary>
+<br>
+
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![KNIME](https://img.shields.io/badge/KNIME-FDD800?style=for-the-badge&logo=knime&logoColor=black)
 
-### 🎮 Desarrollo de videojuegos
+</details>
+
+<details>
+<summary><b>🎮 Desarrollo de videojuegos</b></summary>
+<br>
+
 ![Godot](https://img.shields.io/badge/Godot-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
 ![Unity](https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white)
 
-### 🛠️ Herramientas
+</details>
+
+<details>
+<summary><b>🛠️ Herramientas</b></summary>
+<br>
+
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
@@ -142,6 +203,8 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![Monaco Editor](https://img.shields.io/badge/Monaco_Editor-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Apidog](https://img.shields.io/badge/Apidog-F44A53?style=for-the-badge&logo=swagger&logoColor=white)
 ![Newman](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+</details>
 
 ---
 
@@ -154,6 +217,15 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 
 <div align="center">
   <img src="https://streak-stats.demolab.com/?user=fnvalena&background=0D1117&ring=3B82F6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0&stroke=30363D&border=30363D" alt="Racha de contribuciones"/>
+</div>
+
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/fnvalena/fnvalena/output/github-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/fnvalena/fnvalena/output/github-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/fnvalena/fnvalena/output/github-snake-dark.svg" alt="Serpiente de contribuciones"/>
+  </picture>
 </div>
 
 ---
