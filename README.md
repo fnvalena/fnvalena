@@ -5,7 +5,7 @@
 **Estudiante de informática y todo lo que viene con ella 💻✨**
 
 <a href="https://github.com/fnvalena">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=A78BFA&center=true&vCenter=true&width=520&lines=Backend+y+APIs+REST;Apps+m%C3%B3viles+e+IoT;An%C3%A1lisis+de+datos;Automatizaci%C3%B3n+de+procesos;Sistemas+multiagente+de+IA" alt="Texto animado"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=900&color=58A6FF&center=true&vCenter=true&width=520&lines=Backend+y+APIs+REST;Apps+m%C3%B3viles+e+IoT;An%C3%A1lisis+de+datos;Automatizaci%C3%B3n+de+procesos;Sistemas+multiagente+de+IA" alt="Texto animado"/>
 </a>
 
 Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo real.
@@ -219,12 +219,12 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ## 📊 Estadísticas en GitHub
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fnvalena&show_icons=true&hide_border=false&bg_color=0D1117&title_color=A78BFA&text_color=94A3B8&icon_color=3B82F6&border_color=30363D" alt="Estadísticas de GitHub"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fnvalena&layout=compact&bg_color=0D1117&title_color=A78BFA&text_color=94A3B8&border_color=30363D" alt="Lenguajes más usados"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=fnvalena&show_icons=true&hide_border=false&bg_color=0D1117&title_color=58A6FF&text_color=94A3B8&icon_color=58A6FF&border_color=30363D" alt="Estadísticas de GitHub"/>
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fnvalena&layout=compact&bg_color=0D1117&title_color=58A6FF&text_color=94A3B8&border_color=30363D" alt="Lenguajes más usados"/>
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=fnvalena&background=0D1117&ring=3B82F6&fire=A78BFA&currStreakLabel=A78BFA&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0&stroke=30363D&border=30363D" alt="Racha de contribuciones"/>
+  <img src="https://streak-stats.demolab.com/?user=fnvalena&background=0D1117&ring=58A6FF&fire=58A6FF&currStreakLabel=58A6FF&sideLabels=94A3B8&dates=94A3B8&currStreakNum=E2E8F0&sideNums=E2E8F0&stroke=30363D&border=30363D" alt="Racha de contribuciones"/>
 </div>
 
 
