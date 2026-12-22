@@ -19,8 +19,9 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## 👩🏽‍💻 Sobre mí
 
-- 🏥 **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Desarrollé una herramienta interna que limpia y ordena automáticamente los marcajes de unos 5.000 funcionarios según su horario programado, además de utilidades para limpieza de bases de datos y cálculo de horas extras.
-- 🔐 Actualmente diseño un sistema web interno y seguro para cruzar datos de asistencia, contratos y ausentismo, basado en **CIS Controls** y la normativa chilena de protección de datos.
+- 🏥 **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Creo herramientas internas para mi equipo: orden automático de marcajes de unos 5.000 funcionarios, conversión de los archivos de los relojes biométricos para su carga oficial y limpieza de usuarios inactivos en los relojes.
+- 🔐 Diseño sistemas internos con acceso controlado, basados en **CIS Controls** y la normativa chilena de protección de datos.
+- 🤖 Explorando **sistemas multiagente de IA** aplicados a la música electrónica.
 - 🌱 Me interesan el **backend**, la **seguridad**, el **análisis de datos** y el **IoT**.
 - 🤝 Abierta a colaborar en proyectos **Spring Boot**, **Node.js**, **Django** o **FastAPI**.
 
@@ -28,16 +29,36 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## 🚀 Proyectos destacados
 
+### 🌐 Full stack y web
+
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**IoTSolutions**](https://github.com/fnvalena/IoTSolutions) | App Android para la gestión de una bodega inteligente. | Android Studio · Android |
-| [**SGR Backend**](https://github.com/Ren-reno/SGR---Backend) | API REST con autenticación JWT para un Sistema de Gestión de Resultados (proyecto en equipo). Colección de pruebas con 62 peticiones automatizadas. | API REST · JWT · Newman · Apidog |
-| [**Typing Speed Test**](https://github.com/fnvalena/typing-speed-test) · [demo](https://typing-speed-test-gold-eight.vercel.app) | Test de velocidad de escritura con cálculo de WPM, precisión y dos modos de tiempo. | HTML · CSS · JavaScript · Vercel |
-| **EcoEnergy** | Aplicación web backend desarrollada por fases. | Django · Python |
-| **Estacionamiento inteligente** | Prototipo con sensor ultrasónico, servomotor y alertas visuales/sonoras. | Arduino · Tinkercad |
+| [**Unsplash Collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-iota.vercel.app) | Busca imágenes de Unsplash y organízalas en colecciones propias. Grilla masonry con scroll infinito, modo oscuro y API propia. | React · Vite · Zustand · Express · MongoDB |
+| [**NoteCode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-two.vercel.app) | App para escribir y compartir código con un link único. Editor Monaco con 12 lenguajes y temas claro/oscuro. | JavaScript · Monaco · FastAPI · PostgreSQL (Neon) |
+| [**Mantenedor de calificaciones nuam**](https://github.com/fnvalena/mantenedor-calificaciones-nuam) | Mantenedor de calificaciones tributarias con roles, gestión de cuentas y auditoría (proyecto en equipo). | Django 5 · PostgreSQL · pytest |
+| [**SGR Backend**](https://github.com/Ren-reno/SGR---Backend) | API REST con autenticación JWT para un Sistema de Gestión de Resultados (proyecto en equipo). 62 pruebas automatizadas. | API REST · JWT · Newman · Apidog |
+| [**EcoEnergy**](https://github.com/fnvalena/ecoenergy-fase1-ti3041) | Aplicación web backend desarrollada por fases. | Django · Python |
+| [**Typing Speed Test**](https://github.com/fnvalena/typing-speed-test) · [demo](https://typing-speed-test-gold-eight.vercel.app) | Test de velocidad de escritura con cálculo de WPM, precisión y dos modos de tiempo. | HTML · CSS · JavaScript |
+| [**Flip The Coin**](https://github.com/fnvalena/flip-the-coin) | Reto responsive de devChallenges: lanzar una moneda. | HTML · CSS · JavaScript |
+
+### 📱 Móvil e IoT
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**IoTSolutions**](https://github.com/fnvalena/IoTSolutions) | App Android para la gestión de una bodega inteligente, conectada a sensores. | Android Studio · Firebase · NodeMCU |
+| **Estacionamiento inteligente** | Prototipo con sensor ultrasónico, servomotor y alertas visuales y sonoras. | Arduino · Tinkercad |
 | **Mentes en Red** | Sistema de riego inteligente offline para agricultores de la Región de Coquimbo (proyecto de emprendimiento). | IoT · TinyML · LoRa |
-| **InventoryAPI** | API para gestión de inventario. | Spring Boot / Node.js |
-| **Chat-support-bot** | Bot de soporte conversacional. | Node.js |
+
+### 🔒 Repositorios privados
+
+Estos proyectos están en repositorios privados. Si te interesa revisar alguno, escríbeme y te doy acceso de lectura 🙌
+
+| Proyecto | Descripción |
+|---|---|
+| **Nexos Studio** | App para proyectar el celular en el PC por Bluetooth y Wi-Fi. |
+| **Rave Agents** | Sistema multiagente de IA que compone música electrónica (techno, rave, EBM). |
+| **Conversor de marcajes** | Convierte los archivos de 10 relojes biométricos al formato de carga oficial de asistencia. |
+| **Limpieza de relojes biométricos** | Cruza enrolamientos, marcajes y contratos para detectar usuarios inactivos y liberar capacidad en los relojes. |
 
 ---
 
@@ -53,6 +74,9 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ### 🎨 Frontend
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
+![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
@@ -73,6 +97,9 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![Oracle](https://img.shields.io/badge/Oracle-F80000?style=for-the-badge&logo=oracle&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Neon](https://img.shields.io/badge/Neon-00E599?style=for-the-badge&logo=postgresql&logoColor=black)
+![Firebase](https://img.shields.io/badge/Firebase-DD2C00?style=for-the-badge&logo=firebase&logoColor=white)
 
 ### ☁️ Cloud, DevOps e Infraestructura
 ![AWS EC2](https://img.shields.io/badge/AWS_EC2-FF9900?style=for-the-badge&logo=amazonec2&logoColor=white)
@@ -87,6 +114,7 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
+![NodeMCU](https://img.shields.io/badge/NodeMCU_ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?style=for-the-badge&logo=tinkercad&logoColor=white)
 ![LoRa](https://img.shields.io/badge/LoRa-1E88E5?style=for-the-badge&logo=lora&logoColor=white)
 ![TinyML](https://img.shields.io/badge/TinyML-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
@@ -110,6 +138,8 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white)
+![Monaco Editor](https://img.shields.io/badge/Monaco_Editor-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Apidog](https://img.shields.io/badge/Apidog-F44A53?style=for-the-badge&logo=swagger&logoColor=white)
 ![Newman](https://img.shields.io/badge/Newman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
