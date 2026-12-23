@@ -23,7 +23,7 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## Sobre mí
 
-- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Creo herramientas internas para mi equipo: orden automático de marcajes de unos 5.000 funcionarios, conversión de los archivos de los relojes biométricos para su carga oficial y limpieza de usuarios inactivos en los relojes.
+- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Creo herramientas internas para mi equipo: orden automático de marcajes de unos 5.000 funcionarios, conversión de los archivos de los relojes biométricos para su carga oficial, control de ausentismo y limpieza de usuarios inactivos en los relojes.
 - Diseño sistemas internos con acceso controlado, basados en **CIS Controls** y la normativa chilena de protección de datos.
 - Actualmente exploro **sistemas multiagente de IA** aplicados a la música electrónica.
 - Me interesan el **backend**, la **seguridad**, el **análisis de datos** y el **IoT**.
@@ -70,14 +70,25 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ### 🔒 Repositorios privados
 
-Estos proyectos están en repositorios privados. Si te interesa revisar alguno, escríbeme y te doy acceso de lectura 🙌
+Estos proyectos están en repositorios privados. Si te interesa revisar alguno, escríbeme y te doy acceso de lectura.
 
-| Proyecto | Descripción |
-|---|---|
-| **Nexos Studio** | App para proyectar el celular en el PC por Bluetooth y Wi-Fi. |
-| **Rave Agents** | Sistema multiagente de IA que compone música electrónica (techno, rave, EBM). |
-| **Conversor de marcajes** | Convierte los archivos de 10 relojes biométricos al formato de carga oficial de asistencia. |
-| **Limpieza de relojes biométricos** | Cruza enrolamientos, marcajes y contratos para detectar usuarios inactivos y liberar capacidad en los relojes. |
+**Herramientas para el área de asistencia de RR.HH. (Hospital San Pablo de Coquimbo)**
+
+Suite de herramientas web que funcionan sin instalación ni conexión, con acceso controlado, pensadas para que el equipo de asistencia las use sin conocimientos técnicos.
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **Conversor de marcaciones a SIRH** | Convierte los archivos de hasta 10 relojes biométricos ZKTeco al Excel de 19 columnas que exige SIRH para la carga de asistencia. Reemplaza un proceso manual de fórmulas sobre miles de filas. | HTML · CSS · JavaScript |
+| **Control de ausentismo** | Cruza día por día las ausencias descargadas de SIRH con los contratos de contrata y honorarios, para distinguir inasistencias reales de las causadas por falta de contrato. Genera el Excel de revisión. | HTML · CSS · JavaScript |
+| **Limpieza de relojes biométricos** | Cruza enrolamientos con hasta dos años de marcajes y detecta a quienes no marcan hace 12, 18 o 24 meses, para liberar capacidad en los relojes. | HTML · CSS · JavaScript |
+
+**Proyectos personales**
+
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| **Rave Agents** | Estudio de música electrónica hecho de agentes de IA que colaboran: componen, se escuchan, se critican y se corrigen hasta entregar pistas WAV, MIDI multipista y un paquete listo para DAW. | Python · FastAPI · Claude API · Docker |
+| **Nexos Studio** | Proyecta la pantalla de un celular Android en el PC por Wi-Fi o Bluetooth, sin cables ni internet. Ajusta la calidad según la conexión. | Kotlin · Python · PySide6 (Qt) · H.264 |
+| **PNK Inmobiliaria** | Sitio web de una inmobiliaria en Coquimbo: listado y buscador de propiedades, búsqueda por mapa, registro de propietarios y gestores, y panel de administración. | HTML · CSS · JavaScript |
 
 ---
 
@@ -90,6 +101,7 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 <br>
 
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-0095D5?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white)
@@ -124,6 +136,8 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 ![JWT](https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white)
 ![REST API](https://img.shields.io/badge/REST_API-02569B?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Claude API](https://img.shields.io/badge/Claude_API-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![PySide6 Qt](https://img.shields.io/badge/PySide6_(Qt)-41CD52?style=for-the-badge&logo=qt&logoColor=white)
 
 </details>
 
@@ -162,6 +176,7 @@ Estos proyectos están en repositorios privados. Si te interesa revisar alguno, 
 
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Android Studio](https://img.shields.io/badge/Android_Studio-3DDC84?style=for-the-badge&logo=androidstudio&logoColor=white)
+![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00878F?style=for-the-badge&logo=arduino&logoColor=white)
 ![NodeMCU](https://img.shields.io/badge/NodeMCU_ESP8266-E7352C?style=for-the-badge&logo=espressif&logoColor=white)
 ![Tinkercad](https://img.shields.io/badge/Tinkercad-1477D1?style=for-the-badge&logo=tinkercad&logoColor=white)
