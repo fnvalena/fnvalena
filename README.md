@@ -35,26 +35,9 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ### 🌱 Borjita
 
-<table>
-<tr>
-<td width="38%" align="center">
-  <a href="https://github.com/fnvalena/borjita"><img src="https://raw.githubusercontent.com/fnvalena/borjita/main/portada.png" alt="Portada de Borjita: siete araucarias que crecen bajo un sol amarillo" width="100%"/></a>
-</td>
-<td>
-
-**[Borjita](https://github.com/fnvalena/borjita)** es una enciclopedia interactiva hecha para acompañar a un niño mientras crece, desde sus primeros pasos a los 3 años hasta que termina el liceo.
-
-Como una araucaria, crece en siete etapas, de **Brote** a **Cumbre**. En cada una le enseña un poquito de todo: arte, música, ciencias, matemáticas, emociones. Le hace preguntas, escucha lo que le gusta y celebra cada acierto junto a un jilguero que lo anima. Cada aprendizaje termina con una misión para vivir lejos de la pantalla.
-
-Es un proyecto que voy a seguir cuidando y actualizando con el tiempo, a medida que él crezca.
-
-<sub><i>"No te conozco, pero te sueño."</i></sub>
-
-`HTML` · `CSS` · `JavaScript`
-
-</td>
-</tr>
-</table>
+| Proyecto | Descripción | Stack |
+|---|---|---|
+| [**Borjita**](https://github.com/fnvalena/borjita) | Una enciclopedia interactiva que acompaña a un niño mientras crece, de los 3 años hasta que termina el liceo. Como una araucaria, avanza en siete etapas, de Brote a Cumbre: le enseña un poquito de todo, escucha lo que le gusta, celebra cada acierto junto a un jilguero y cada aprendizaje termina con una misión lejos de la pantalla. Un proyecto que seguiré cuidando a medida que él crezca. <br><sub><i>"No te conozco, pero te sueño."</i></sub> | HTML · CSS · JavaScript |
 
 ### 🆕 Últimos repositorios
 
