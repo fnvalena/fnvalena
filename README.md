@@ -33,6 +33,29 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## 🚀 Proyectos destacados
 
+### 🌱 Borjita
+
+<table>
+<tr>
+<td width="38%" align="center">
+  <a href="https://github.com/fnvalena/borjita"><img src="https://raw.githubusercontent.com/fnvalena/borjita/main/portada.png" alt="Portada de Borjita: siete araucarias que crecen bajo un sol amarillo" width="100%"/></a>
+</td>
+<td>
+
+**[Borjita](https://github.com/fnvalena/borjita)** es una enciclopedia interactiva hecha para acompañar a un niño mientras crece, desde sus primeros pasos a los 3 años hasta que termina el liceo.
+
+Como una araucaria, crece en siete etapas, de **Brote** a **Cumbre**. En cada una le enseña un poquito de todo: arte, música, ciencias, matemáticas, emociones. Le hace preguntas, escucha lo que le gusta y celebra cada acierto junto a un jilguero que lo anima. Cada aprendizaje termina con una misión para vivir lejos de la pantalla.
+
+Es un proyecto que voy a seguir cuidando y actualizando con el tiempo, a medida que él crezca.
+
+<sub><i>"No te conozco, pero te sueño."</i></sub>
+
+`HTML` · `CSS` · `JavaScript`
+
+</td>
+</tr>
+</table>
+
 ### 🆕 Últimos repositorios
 
 <sub>Esta tabla se actualiza automáticamente todos los días.</sub>
