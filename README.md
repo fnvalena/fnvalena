@@ -44,6 +44,14 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 <sub>Esta tabla se actualiza automáticamente todos los días.</sub>
 
 <!--LATEST_REPOS:START-->
+| Repositorio | Lenguaje | Actualizado |
+|---|---|---|
+| [**borjita**](https://github.com/fnvalena/borjita) | HTML | 25 dic 2026 |
+| [**unsplash-collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-api-lake.vercel.app) | JavaScript | 14 dic 2026 |
+| [**notecode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-seven.vercel.app) | JavaScript | 13 dic 2026 |
+| [**flip-the-coin**](https://github.com/fnvalena/flip-the-coin) | HTML | 13 dic 2026 |
+| [**mantenedor-calificaciones-nuam**](https://github.com/fnvalena/mantenedor-calificaciones-nuam) | Python | 3 dic 2026 |
+| [**IoTSolutions**](https://github.com/fnvalena/IoTSolutions) | Kotlin | 12 nov 2026 |
 <!--LATEST_REPOS:END-->
 
 ### 🌐 Full stack y web
