@@ -26,15 +26,14 @@ def fetch_repos():
 def build_block(repos):
     repos = [r for r in repos if not r["fork"] and not r["private"] and r["name"] != USER]
     repos = repos[:LIMIT]
-    lines = ["| Repositorio | Descripción | Lenguaje | Actualizado |", "|---|---|---|---|"]
+    lines = ["| Repositorio | Lenguaje | Actualizado |", "|---|---|---|"]
     for r in repos:
         fecha = datetime.strptime(r["pushed_at"][:10], "%Y-%m-%d")
-        desc = (r.get("description") or "—").replace("|", "/")
         lenguaje = r.get("language") or "—"
         nombre = f"[**{r['name']}**]({r['html_url']})"
         if r.get("homepage"):
             nombre += f" · [demo]({r['homepage']})"
-        lines.append(f"| {nombre} | {desc} | {lenguaje} | {fecha.day} {MESES[fecha.month - 1]} {fecha.year} |")
+        lines.append(f"| {nombre} | {lenguaje} | {fecha.day} {MESES[fecha.month - 1]} {fecha.year} |")
     return "\n".join(lines)
 
 

@@ -23,7 +23,7 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## Sobre mí
 
-- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Creo herramientas internas para mi equipo: orden automático de marcajes de unos 5.000 funcionarios, conversión de los archivos de los relojes biométricos para su carga oficial, control de ausentismo y limpieza de usuarios inactivos en los relojes.
+- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Desarrollo herramientas internas que automatizan procesos del área de asistencia.
 - Diseño sistemas internos con acceso controlado, basados en **CIS Controls** y la normativa chilena de protección de datos.
 - Actualmente exploro **sistemas multiagente de IA** aplicados a la música electrónica.
 - Me interesan el **backend**, la **seguridad**, el **análisis de datos** y el **IoT**.
@@ -37,64 +37,47 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**Borjita**](https://github.com/fnvalena/borjita) | Una enciclopedia interactiva que acompaña a un niño mientras crece, de los 3 años hasta que termina el liceo. Como una araucaria, avanza en siete etapas, de Brote a Cumbre: le enseña un poquito de todo, escucha lo que le gusta, celebra cada acierto junto a un jilguero y cada aprendizaje termina con una misión lejos de la pantalla. Un proyecto que seguiré cuidando a medida que él crezca. <br><sub><i>"No te conozco, pero te sueño."</i></sub> | HTML · CSS · JavaScript |
+| [**Borjita**](https://github.com/fnvalena/borjita) | Una enciclopedia interactiva que crece junto a un niño, desde sus primeros años hasta el liceo. <br><sub><i>"No te conozco, pero te sueño."</i></sub> | HTML · CSS · JavaScript |
 
 ### 🆕 Últimos repositorios
 
 <sub>Esta tabla se actualiza automáticamente todos los días.</sub>
 
 <!--LATEST_REPOS:START-->
-| Repositorio | Descripción | Lenguaje | Actualizado |
-|---|---|---|---|
-| [**borjita**](https://github.com/fnvalena/borjita) | — | HTML | 25 dic 2026 |
-| [**unsplash-collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-api-lake.vercel.app) | App full stack para el reto Unsplash Collection de devChallenges.io: busca fotos de Unsplash, revisa sus detalles y organízalas en colecciones propias. React + Zustand en el frontend y API en Node.js/Express con MongoDB. | JavaScript | 14 dic 2026 |
-| [**notecode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-seven.vercel.app) | NoteCode: app para crear y compartir código con un link único. FastAPI + SQLite + Monaco Editor. Reto fullstack de devChallenges.io. | JavaScript | 13 dic 2026 |
-| [**flip-the-coin**](https://github.com/fnvalena/flip-the-coin) | Flip The Coin — juego responsive para lanzar una moneda, hecho con HTML, CSS y JavaScript. Solución al desafío de devChallenges.io. | HTML | 13 dic 2026 |
-| [**mantenedor-calificaciones-nuam**](https://github.com/fnvalena/mantenedor-calificaciones-nuam) | Aplicación web Django para gestionar calificaciones tributarias de corredores de bolsa. | Python | 3 dic 2026 |
-| [**IoTSolutions**](https://github.com/fnvalena/IoTSolutions) | App Android de gestión de bodega inteligente (IoT Solutions) desarrollada en Kotlin y Jetpack Compose. Incluye inicio de sesión, perfil de usuario, mantenedor de productos con cálculo de stock y márgenes, y monitoreo simulado de temperatura, humedad, luces y puerta. Evaluación Sumativa I – Aplicaciones Móviles para IoT, INACAP La Serena. | Kotlin | 12 nov 2026 |
 <!--LATEST_REPOS:END-->
 
 ### 🌐 Full stack y web
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**Unsplash Collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-iota.vercel.app) | Busca imágenes de Unsplash y organízalas en colecciones propias. Grilla masonry con scroll infinito, modo oscuro y API propia. | React · Vite · Zustand · Express · MongoDB |
-| [**NoteCode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-two.vercel.app) | App para escribir y compartir código con un link único. Editor Monaco con 12 lenguajes y temas claro/oscuro. | JavaScript · Monaco · FastAPI · PostgreSQL (Neon) |
-| [**Mantenedor de calificaciones nuam**](https://github.com/fnvalena/mantenedor-calificaciones-nuam) | Mantenedor de calificaciones tributarias con roles, gestión de cuentas y auditoría (proyecto en equipo). | Django 5 · PostgreSQL · pytest |
-| [**SGR Backend**](https://github.com/Ren-reno/SGR---Backend) | API REST con autenticación JWT para un Sistema de Gestión de Resultados (proyecto en equipo). 62 pruebas automatizadas. | API REST · JWT · Newman · Apidog |
-| [**EcoEnergy**](https://github.com/fnvalena/ecoenergy-fase1-ti3041) | Aplicación web backend desarrollada por fases. | Django · Python |
-| [**Typing Speed Test**](https://github.com/fnvalena/typing-speed-test) · [demo](https://typing-speed-test-gold-eight.vercel.app) | Test de velocidad de escritura con cálculo de WPM, precisión y dos modos de tiempo. | HTML · CSS · JavaScript |
-| [**Flip The Coin**](https://github.com/fnvalena/flip-the-coin) | Reto responsive de devChallenges: lanzar una moneda. | HTML · CSS · JavaScript |
+| [**Unsplash Collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-iota.vercel.app) | Colecciones de imágenes de Unsplash. | React · Express · MongoDB |
+| [**NoteCode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-two.vercel.app) | Compartir código con un link único. | JavaScript · FastAPI |
+| [**Mantenedor de calificaciones nuam**](https://github.com/fnvalena/mantenedor-calificaciones-nuam) | Mantenedor de calificaciones tributarias (proyecto en equipo). | Django · PostgreSQL |
+| [**SGR Backend**](https://github.com/Ren-reno/SGR---Backend) | API REST con autenticación JWT (proyecto en equipo). | API REST · JWT |
+| [**EcoEnergy**](https://github.com/fnvalena/ecoenergy-fase1-ti3041) | Aplicación web de monitoreo energético. | Django · Python |
+| [**Typing Speed Test**](https://github.com/fnvalena/typing-speed-test) · [demo](https://typing-speed-test-gold-eight.vercel.app) | Test de velocidad de escritura. | HTML · CSS · JavaScript |
+| [**Flip The Coin**](https://github.com/fnvalena/flip-the-coin) | Lanzar una moneda. | HTML · CSS · JavaScript |
 
 ### 📱 Móvil e IoT
 
 | Proyecto | Descripción | Stack |
 |---|---|---|
-| [**IoTSolutions**](https://github.com/fnvalena/IoTSolutions) | App Android para la gestión de una bodega inteligente, conectada a sensores. | Android Studio · Firebase · NodeMCU |
-| **Estacionamiento inteligente** | Prototipo con sensor ultrasónico, servomotor y alertas visuales y sonoras. | Arduino · Tinkercad |
-| **Mentes en Red** | Sistema de riego inteligente offline para agricultores de la Región de Coquimbo (proyecto de emprendimiento). | IoT · TinyML · LoRa |
+| [**IoTSolutions**](https://github.com/fnvalena/IoTSolutions) | App para una bodega inteligente. | Kotlin · Firebase |
+| **Estacionamiento inteligente** | Prototipo de estacionamiento con sensores. | Arduino |
+| **Mentes en Red** | Riego inteligente para agricultores (emprendimiento). | IoT |
 
 ### 🔒 Repositorios privados
 
-Estos proyectos están en repositorios privados. Si te interesa revisar alguno, escríbeme y te doy acceso de lectura.
+Si te interesa revisar alguno, escríbeme y te doy acceso de lectura.
 
-**Herramientas para el área de asistencia de RR.HH. (Hospital San Pablo de Coquimbo)**
-
-Suite de herramientas web que funcionan sin instalación ni conexión, con acceso controlado, pensadas para que el equipo de asistencia las use sin conocimientos técnicos.
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| **Conversor de marcaciones a SIRH** | Convierte los archivos de hasta 10 relojes biométricos ZKTeco al Excel de 19 columnas que exige SIRH para la carga de asistencia. Reemplaza un proceso manual de fórmulas sobre miles de filas. | HTML · CSS · JavaScript |
-| **Control de ausentismo** | Cruza día por día las ausencias descargadas de SIRH con los contratos de contrata y honorarios, para distinguir inasistencias reales de las causadas por falta de contrato. Genera el Excel de revisión. | HTML · CSS · JavaScript |
-| **Limpieza de relojes biométricos** | Cruza enrolamientos con hasta dos años de marcajes y detecta a quienes no marcan hace 12, 18 o 24 meses, para liberar capacidad en los relojes. | HTML · CSS · JavaScript |
-
-**Proyectos personales**
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| **Rave Agents** | Estudio de música electrónica hecho de agentes de IA que colaboran: componen, se escuchan, se critican y se corrigen hasta entregar pistas WAV, MIDI multipista y un paquete listo para DAW. | Python · FastAPI · Claude API · Docker |
-| **Nexos Studio** | Proyecta la pantalla de un celular Android en el PC por Wi-Fi o Bluetooth, sin cables ni internet. Ajusta la calidad según la conexión. | Kotlin · Python · PySide6 (Qt) · H.264 |
-| **PNK Inmobiliaria** | Sitio web de una inmobiliaria en Coquimbo: listado y buscador de propiedades, búsqueda por mapa, registro de propietarios y gestores, y panel de administración. | HTML · CSS · JavaScript |
+| Proyecto | Descripción |
+|---|---|
+| **Conversor de marcaciones** | Herramienta interna de asistencia de RR.HH. |
+| **Control de ausentismo** | Herramienta interna de asistencia de RR.HH. |
+| **Limpieza de relojes biométricos** | Herramienta interna de asistencia de RR.HH. |
+| **Rave Agents** | Música electrónica creada con agentes de IA. |
+| **Nexos Studio** | Proyección del celular en el PC. |
+| **PNK Inmobiliaria** | Sitio web de una inmobiliaria. |
 
 ---
 
