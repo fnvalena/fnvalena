@@ -46,7 +46,7 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 <!--LATEST_REPOS:START-->
 | Repositorio | Descripción | Lenguaje | Actualizado |
 |---|---|---|---|
-| [**borjita**](https://github.com/fnvalena/borjita) | — | HTML | 23 dic 2026 |
+| [**borjita**](https://github.com/fnvalena/borjita) | — | HTML | 25 dic 2026 |
 | [**unsplash-collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-api-lake.vercel.app) | App full stack para el reto Unsplash Collection de devChallenges.io: busca fotos de Unsplash, revisa sus detalles y organízalas en colecciones propias. React + Zustand en el frontend y API en Node.js/Express con MongoDB. | JavaScript | 14 dic 2026 |
 | [**notecode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-seven.vercel.app) | NoteCode: app para crear y compartir código con un link único. FastAPI + SQLite + Monaco Editor. Reto fullstack de devChallenges.io. | JavaScript | 13 dic 2026 |
 | [**flip-the-coin**](https://github.com/fnvalena/flip-the-coin) | Flip The Coin — juego responsive para lanzar una moneda, hecho con HTML, CSS y JavaScript. Solución al desafío de devChallenges.io. | HTML | 13 dic 2026 |
