@@ -10,6 +10,27 @@ USER = "fnvalena"
 LIMIT = 6
 START = "<!--LATEST_REPOS:START-->"
 END = "<!--LATEST_REPOS:END-->"
+CORTAS = {
+    "borjita": "Enciclopedia interactiva que crece junto a un niño.",
+    "unsplash-collection": "Colecciones de imágenes de Unsplash.",
+    "notecode": "App para compartir código con un link único.",
+    "flip-the-coin": "Juego para lanzar una moneda.",
+    "mantenedor-calificaciones-nuam": "Mantenedor de calificaciones tributarias.",
+    "IoTSolutions": "App Android para una bodega inteligente.",
+    "ecoenergy-fase1-ti3041": "Monitoreo de consumo energético.",
+    "typing-speed-test": "Test de velocidad de escritura.",
+}
+MAX_DESC = 70
+
+
+def corta(r):
+    if r["name"] in CORTAS:
+        return CORTAS[r["name"]]
+    d = (r.get("description") or "—").replace("|", "/")
+    d = d.split(". ")[0].split(":")[0].strip()
+    return d if len(d) <= MAX_DESC else d[:MAX_DESC].rsplit(" ", 1)[0] + "…"
+
+
 MESES = ["ene", "feb", "mar", "abr", "may", "jun", "jul", "ago", "sep", "oct", "nov", "dic"]
 
 
@@ -26,14 +47,14 @@ def fetch_repos():
 def build_block(repos):
     repos = [r for r in repos if not r["fork"] and not r["private"] and r["name"] != USER]
     repos = repos[:LIMIT]
-    lines = ["| Repositorio | Lenguaje | Actualizado |", "|---|---|---|"]
+    lines = ["| Repositorio | Descripción | Lenguaje | Actualizado |", "|---|---|---|---|"]
     for r in repos:
         fecha = datetime.strptime(r["pushed_at"][:10], "%Y-%m-%d")
         lenguaje = r.get("language") or "—"
         nombre = f"[**{r['name']}**]({r['html_url']})"
         if r.get("homepage"):
             nombre += f" · [demo]({r['homepage']})"
-        lines.append(f"| {nombre} | {lenguaje} | {fecha.day} {MESES[fecha.month - 1]} {fecha.year} |")
+        lines.append(f"| {nombre} | {corta(r)} | {lenguaje} | {fecha.day} {MESES[fecha.month - 1]} {fecha.year} |")
     return "\n".join(lines)
 
 

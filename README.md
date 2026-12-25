@@ -23,7 +23,7 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## Sobre mí
 
-- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Desarrollo herramientas internas que automatizan procesos del área de asistencia.
+- **Técnica de Asistencia en RR.HH. — Hospital San Pablo de Coquimbo (red MINSAL).** Desarrollo herramientas internas que automatizan procesos del área de asistencia, como la carga de marcajes, el control de ausentismo y la limpieza de relojes biométricos.
 - Diseño sistemas internos con acceso controlado, basados en **CIS Controls** y la normativa chilena de protección de datos.
 - Actualmente exploro **sistemas multiagente de IA** aplicados a la música electrónica.
 - Me interesan el **backend**, la **seguridad**, el **análisis de datos** y el **IoT**.
@@ -76,15 +76,15 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ### 🔒 Repositorios privados
 
-Si te interesa revisar alguno, escríbeme y te doy acceso de lectura.
+Las tres primeras son herramientas internas para el área de asistencia de RR.HH. del Hospital San Pablo de Coquimbo. Si te interesa revisar alguno, escríbeme y te doy acceso de lectura.
 
 | Proyecto | Descripción |
 |---|---|
-| **Conversor de marcaciones** | Herramienta interna de asistencia de RR.HH. |
-| **Control de ausentismo** | Herramienta interna de asistencia de RR.HH. |
-| **Limpieza de relojes biométricos** | Herramienta interna de asistencia de RR.HH. |
-| **Rave Agents** | Música electrónica creada con agentes de IA. |
-| **Nexos Studio** | Proyección del celular en el PC. |
+| **Conversor de marcaciones** | Convierte las marcaciones de los relojes biométricos al formato de carga de asistencia. |
+| **Control de ausentismo** | Distingue inasistencias reales de las causadas por falta de contrato. |
+| **Limpieza de relojes biométricos** | Detecta funcionarios inactivos para liberar espacio en los relojes. |
+| **Rave Agents** | Estudio de música electrónica creado con agentes de IA. |
+| **Nexos Studio** | Proyecta la pantalla del celular en el PC por Wi-Fi o Bluetooth. |
 | **PNK Inmobiliaria** | Sitio web de una inmobiliaria. |
 
 ---
