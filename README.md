@@ -40,7 +40,7 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 <!--LATEST_REPOS:START-->
 | Repositorio | Descripción | Lenguaje | Actualizado |
 |---|---|---|---|
-| [**borjita**](https://github.com/fnvalena/borjita) | Enciclopedia interactiva que crece junto a un niño. | HTML | 25 dic 2026 |
+| [**borjita**](https://github.com/fnvalena/borjita) | Una enciclopedia interactiva que crece junto a un niño, desde sus primeros años hasta el liceo. <br><sub><i>"No te conozco, pero te sueño."</i></sub> | HTML | 25 dic 2026 |
 | [**unsplash-collection**](https://github.com/fnvalena/unsplash-collection) · [demo](https://unsplash-collection-api-lake.vercel.app) | Colecciones de imágenes de Unsplash. | JavaScript | 14 dic 2026 |
 | [**notecode**](https://github.com/fnvalena/notecode) · [demo](https://notecode-seven.vercel.app) | App para compartir código con un link único. | JavaScript | 13 dic 2026 |
 | [**flip-the-coin**](https://github.com/fnvalena/flip-the-coin) | Juego para lanzar una moneda. | HTML | 13 dic 2026 |
