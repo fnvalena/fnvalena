@@ -11,7 +11,7 @@ LIMIT = 6
 START = "<!--LATEST_REPOS:START-->"
 END = "<!--LATEST_REPOS:END-->"
 CORTAS = {
-    "borjita": "Enciclopedia interactiva que crece junto a un niño.",
+    "borjita": "Una enciclopedia interactiva que crece junto a un niño, desde sus primeros años hasta el liceo. <br><sub><i>\"No te conozco, pero te sueño.\"</i></sub>",
     "unsplash-collection": "Colecciones de imágenes de Unsplash.",
     "notecode": "App para compartir código con un link único.",
     "flip-the-coin": "Juego para lanzar una moneda.",
@@ -46,7 +46,8 @@ def fetch_repos():
 
 def build_block(repos):
     repos = [r for r in repos if not r["fork"] and not r["private"] and r["name"] != USER]
-    repos = repos[:LIMIT]
+    fijos = [r for r in repos if r["name"] == "borjita"]
+    repos = (fijos + [r for r in repos if r["name"] != "borjita"])[:LIMIT]
     lines = ["| Repositorio | Descripción | Lenguaje | Actualizado |", "|---|---|---|---|"]
     for r in repos:
         fecha = datetime.strptime(r["pushed_at"][:10], "%Y-%m-%d")

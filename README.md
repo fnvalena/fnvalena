@@ -33,12 +33,6 @@ Me gusta armar APIs, automatizar cosas aburridas y conectar código con el mundo
 
 ## 🚀 Proyectos destacados
 
-### 🌱 Borjita
-
-| Proyecto | Descripción | Stack |
-|---|---|---|
-| [**Borjita**](https://github.com/fnvalena/borjita) | Una enciclopedia interactiva que crece junto a un niño, desde sus primeros años hasta el liceo. <br><sub><i>"No te conozco, pero te sueño."</i></sub> | HTML · CSS · JavaScript |
-
 ### 🆕 Últimos repositorios
 
 <sub>Esta tabla se actualiza automáticamente todos los días.</sub>
