@@ -77,6 +77,7 @@ Las tres primeras son herramientas internas para el área de asistencia de RR.HH
 | **Conversor de marcaciones** | Convierte las marcaciones de los relojes biométricos al formato de carga de asistencia. |
 | **Control de ausentismo** | Distingue inasistencias reales de las causadas por falta de contrato. |
 | **Limpieza de relojes biométricos** | Detecta funcionarios inactivos para liberar espacio en los relojes. |
+| **Oficina de agentes** | Oficina en 3D con vista a Manhattan donde un equipo de agentes de IA trabaja por tickets de desarrollo y datos. |
 | **Rave Agents** | Estudio de música electrónica creado con agentes de IA. |
 | **Nexos Studio** | Proyecta la pantalla del celular en el PC por Wi-Fi o Bluetooth. |
 | **PNK Inmobiliaria** | Sitio web de una inmobiliaria. |
@@ -109,6 +110,7 @@ Las tres primeras son herramientas internas para el área de asistencia de RR.HH
 ![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![Zustand](https://img.shields.io/badge/Zustand-443E38?style=for-the-badge&logo=react&logoColor=white)
 ![React Router](https://img.shields.io/badge/React_Router-CA4245?style=for-the-badge&logo=reactrouter&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
